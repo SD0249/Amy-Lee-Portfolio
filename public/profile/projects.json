@@ -1,149 +1,90 @@
 {
     "projects" : [
         {
-            "image" : "images/projects/portfolio-poster.png",
-            "title": "Dev Portfolio",
-            "bodyText": "- Developer Portfolio Website made in React\n -  Fully customisable and dynamic, easily change data and images.\n - Dark Mode Support",
+            "image" : "images/projects/rfg-plantgrowth.png",
+            "title": "Room For Growth",
+            "bodyText": "A game in development where you play as a plant trying to grow into a tree, only to realize the game's system is built to stop you from ever winning.\n - Built the enemy plant AI using L-Systems, giving each plant its own growth rules that react to the environment.\n - Refined the growth patterns through multiple rounds of testing until the enemies grew like real trees.\n - Cut down the physics load on the game engine by turning off scripts once plants finished growing and combining separate segment colliders into one main parent object.",
             "links": [
                 {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/dev-portfolio"
+                    "text": "Research Documentation and Implementation notes",
+                    "href": "https://docs.google.com/document/d/1iH5kdZ-ekFP4gdj2MNT1AosBKLKtlGRHsuC1VKth4dE/edit?usp=sharing"
                 },
                 {
-                    "text": "Live",
-                    "href": "https://mayankagarwal.me"
-                }
-            ],
-            "tags" : [
-                "React",
-                "Portfolio",
-                "JavaScript"
-            ]
-        },
-        {
-            "image" : "images/projects/caaring-poster.png",
-            "title": "Caaring -  Cab Share App",
-            "bodyText": "- A Cab Sharing web app made using **Django** for **VIT** Students. People can create a new cab or request to join an existing cab.\n - Added User authentication and password reset using **SendGrid**.\n - Deployed on **heroku** using **gunicorn**.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/Caaring"
+                    "text": "Slides",
+                    "href": "https://docs.google.com/presentation/d/1bxNQjAzVxG6pr_UZQlu-QeAnrKzVpHbtZNqRxyCHUYc/edit?usp=sharing"
                 },
                 {
-                    "text": "Live",
-                    "href": "http://caaring.herokuapp.com"
+                    "text": "Video",
+                    "href": "https://drive.google.com/file/d/1Ciz9tY-tBpkNOT-94UiIPfPeCRjSFRWa/view?usp=sharing"
                 }
             ],
             "tags" : [
-                "Python",
-                "Django",
-                "BootStrap",
-                "SendGrid",
-                "Heroku",
-                "Gunicorn",
-                "VIT"
+                "Unity",
+                "2D",
+                "L-System",
+                "Enemy AI",
+                "Echoes VIP"
             ]
         },
         {
-            "image" : "images/projects/quiet-hours-poster.jpg",
-            "title": "Quiet Hours App",
-            "bodyText": "- An Android App that **automatically silences** your phone during class hours, designed for **VITians**.\n - Option to select class **slots** and **custom time**.\n - Option to put on Vibrate instead of Silent.",
+            "image" : "images/projects/catpunch-title-screen.png",
+            "title": "Cat Punch",
+            "bodyText": "A Spring 26 international game jam project, where you play as a napping cat defending your picnic cookies from invading mice and birds.\n - Programmed mouse enemies with three behaviors.\n - Scaled carry capacity based on each mouse's size.\n - Prevented mice from bumping into each other on overlapping paths by adding a jump action during the Seek state.\n - Featured at BitSummit, an indie game festival in Japan, as a showcased project from KCG.",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/QuietHours-Android"
+                    "href": "https://github.com/SD0249/RITxKCG_03_CatPunch/tree/main/CatPunch/Assets/Amy/Scripts/Mouse"
+                },
+                {
+                    "text": "Game Design Document with thought process on implementation",
+                    "href": "https://docs.google.com/document/d/16_bxaP6DrUJRs31vg-w8uIklEhglcM-uLqRnHfHa1bU/edit?tab=t.jlu905z14b30"
+                },
+                {
+                    "text": "Video",
+                    "href": "https://drive.google.com/file/d/1NXe7cqN8zWD8nyjhGGK7j2p6R_eLRKNX/view?usp=sharing"
+                },
+                {
+                    "text": "Picture of Devs in Kyoto BitSummit",
+                    "href": "https://drive.google.com/file/d/1jS46bmR8ChTSHaZzI_vDlhgiNkenP2Qx/view?usp=sharing"
                 }
             ],
             "tags" : [
-                "Java",
-                "Android",
-                "Alarm Manager",
-                "VIT"
+                "RITxKCG Game Jam",
+                "Unity",
+                "3D",
+                "Enemy AI",
+                "Kyoto BitSummit"
             ]
         },
         {
-            "title": "Secure Chat App",
-            "bodyText": "- An Android App that allows users to send texts in real time.\n - End to End encryption using **RSA** Algorithm.\n - Uses **Firebase** database to store texts.\n - Secured with **Fingerprint** lock.",
+            "image" : "images/projects/dungeon-generation.png",
+            "title": "Procedural Dungeon Generation",
+            "bodyText": "A Fall 26 final project that pairs a mission graph with Wave Function Collapse (WFC) to generate cohesive, structured dungeons much faster than standard WFC.\n - Fixed standard WFC's lack of global layout by building a tool that reads a designer's mission graph, places rooms, and connects them before WFC fills in the tiles.\n - Stopped the generator from building wide, multi-tiled hallways next to each other by using A* pathfinding with dynamic costs.",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/SecureChatApp"
-                }
-            ],
-            "tags" : [
-                "Java",
-                "Android",
-                "Firebase",
-                "RSA"
-            ]
-        },
-        {
-            "title": "MVVM Sample App",
-            "bodyText": "- An Android App that loads data from mock API and show in both **LinearLayout** and **GridLayout RecyclerView**.\n - Offline support using **Room** DB and **NetworkBoundResource**.\n - Uses the **MVVM** architecture.",
-            "links": [
+                    "href": "https://github.com/SD0249/IGME-661-Procedural-Content-Generation/blob/main/Projects/Proj02_DungeonGen/Assets/Scripts/Generator.cs"
+                },
                 {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/mvvm-sample-app"
-                }
-            ],
-            "tags" : [
-                "Kotlin",
-                "Android",
-                "MVVM",
-                "Room",
-                "Coroutines",
-                "Flow",
-                "Hilt-Dagger",
-                "NetworkBoundResource"
-            ]
-        },
-        {
-            "title": "Feed List App",
-            "bodyText": "- An Android App that loads list of feeds from a **paginated** API and shows in a RecyclerView.\n - Uses the **MVVM** architecture.\n - Uses **Paging 3** library along with other Architecture Components.",
-            "links": [
+                    "text": "Proposal & Postmortem Documentation",
+                    "href": "https://docs.google.com/document/d/1pFc3Dt341IvjTr-uvkqJ7VRIvKo5BF3A-JufA6QqxRQ/edit?tab=t.0"
+                },
                 {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/Paginated-App-Feeds-List"
-                }
-            ],
-            "tags" : [
-                "Kotlin",
-                "Android",
-                "MVVM",
-                "Paging 3",
-                "Coroutines",
-                "Flow"
-            ]
-        },
-        {
-            "title": "Task Tracker",
-            "bodyText": "- A simple Task Tracker web app made with **Angular 12**.\n - Uses **mock JSON server** to get, add, delete or update tasks.",
-            "links": [
+                    "text": "Slides",
+                    "href": "https://docs.google.com/presentation/d/1mSuGSJfIsJ1VBryeK9wwqY5ZtMSlxRHFltxW12Ks6BM/edit?usp=sharing"
+                },
                 {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/task-tracker-app"
+                    "text": "Video",
+                    "href": "https://drive.google.com/file/d/1yfQ3yLEnRaolmKv8QNN3rhYTyCWdbQLD/view?usp=sharing"
                 }
             ],
             "tags" : [
-                "TypeScript",
-                "Angular 12",
-                "JavaScript"
-            ]
-        },
-        {
-            "title": "Image Encryption/Decryption",
-            "bodyText": "- A Web App for Image Encryption and Decryption made in **Django**.\n - Uses **SDES** algorithm for encryption/decryption.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/img-encrypt-sdes"
-                }
-            ],
-            "tags" : [
-                "Python",
-                "Django",
-                "SDES",
-                "Cryptography"
+                "Unity",
+                "3D",
+                "Wave Function Collapse",
+                "Level Design",
+                "Dungeon",
+                "Procedural Content Generation"
             ]
         }
     ]

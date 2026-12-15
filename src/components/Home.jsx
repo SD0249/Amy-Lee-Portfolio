@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import Typewriter from 'typewriter-effect';
 import { Fade } from 'react-awesome-reveal';
 import { Link } from 'react-router-dom';
 import endpoints from '../constants/endpoints';
@@ -41,13 +40,7 @@ function Home() {
             <h1 className="hero-name">{data?.name}</h1>
             <div className="hero-roles">
               <span>I&apos;m&nbsp;</span>
-              <Typewriter
-                options={{
-                  loop: true,
-                  autoStart: true,
-                  strings: data?.roles,
-                }}
-              />
+              <span>{data?.roles?.[0]}</span>
             </div>
             {data?.tagline && <p className="hero-tagline">{data.tagline}</p>}
             <div className="hero-cta">

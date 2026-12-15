@@ -34,7 +34,7 @@ const Projects = (props) => {
                 <ProjectCard
                   key={project.title}
                   project={project}
-                  featured={index === 0}
+                  featured={index === data.projects.length - 1}
                 />
               ))}
             </div>

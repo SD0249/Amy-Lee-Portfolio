@@ -8,7 +8,7 @@ const ProjectCard = ({ project, featured = false }) => {
   return (
     <article
       className={`tile tile--interactive project-card ${
-        featured ? 'span-4 project-card--featured' : 'span-2'
+        featured ? 'span-6 project-card--featured' : 'span-3'
       }`}
     >
       {project?.image && (
